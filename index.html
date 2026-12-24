@@ -1,12 +1,160 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Halime Özoymak</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halime Özoymak</title>
+<meta name="description" content="Halime Özoymak, bilgisayar mühendisliği öğrencisi. Projeler ve iletişim.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef1f6; --ink:#101828; --muted:#4a5568; --line:#c9d1de; --accent:#2f4bff; --accent-ink:#ffffff;
+  --head:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --body:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0d1220; --ink:#eef1f8; --muted:#a3adc2; --line:#27304a; --accent:#7f93ff; --accent-ink:#0d1220;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.05rem;line-height:1.65}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+header{padding:1.5rem 0}
+nav{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+nav .mark{font-family:var(--head);font-weight:800;text-decoration:none}
+nav ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;color:var(--muted)}
+nav ul a:hover{color:var(--ink)}
+.hero{padding:clamp(3rem,10vw,8rem) 0 clamp(3rem,8vw,6rem)}
+.hero h1{font-family:var(--head);font-weight:800;font-size:clamp(3.2rem,13vw,9.5rem);line-height:.92;letter-spacing:-.04em;margin:0}
+.hero h1 span{display:block}
+.hero h1 span+span{margin-left:clamp(1rem,8vw,6rem);color:var(--accent)}
+.hero p{max-width:34rem;margin:2.2rem 0 0;font-size:1.25rem;color:var(--muted)}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2rem}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:.4rem;text-decoration:none;font-weight:700;border:2px solid var(--accent)}
+.btn.main{background:var(--accent);color:var(--accent-ink)}
+.btn.alt{color:var(--ink)}
+.btn:hover{transform:translateY(-2px)}
+.btn{transition:transform .15s}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:12rem 1fr;gap:2rem}
+h2{font-family:var(--head);font-size:1.5rem;margin:0}
+.about p{margin:0 0 1rem;max-width:40rem}
+.projects{list-style:none;margin:0;padding:0}
+.projects li{padding:1.4rem 0;border-bottom:1px solid var(--line)}
+.projects li:first-child{padding-top:0}
+.projects h3{font-family:var(--head);font-size:1.35rem;margin:0 0 .3rem}
+.projects p{margin:0 0 .5rem;color:var(--muted);max-width:40rem}
+.projects .tech{font-size:.92rem;font-weight:600}
+.skills{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;margin:0;padding:0}
+.skills li{padding:.35rem .9rem;border:1px solid var(--line);border-radius:2rem}
+.contact a.big{font-family:var(--head);font-weight:800;font-size:clamp(1.6rem,5vw,2.6rem);letter-spacing:-.02em;text-decoration-color:var(--accent);text-decoration-thickness:3px;text-underline-offset:.2em}
+.contact ul{list-style:none;padding:0;margin:1.2rem 0 0;display:flex;gap:1.5rem;flex-wrap:wrap}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.92rem}
+@media (max-width:700px){
+  .grid{grid-template-columns:1fr;gap:1rem}
+  nav ul{gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.btn:hover{transform:none}}
+</style>
 </head>
 <body>
-  <h1>Merhaba, ben Halime</h1>
-  <p>Sitem yakında burada olacak.</p>
+<header>
+  <div class="wrap">
+    <nav aria-label="Ana menü">
+      <a class="mark" href="#top">halimeozoymak.me</a>
+      <ul>
+        <li><a href="#hakkimda">Hakkımda</a></li>
+        <li><a href="#projeler">Projeler</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <h4><span>Halime</span><span>Özoymak</span></h4>
+      <p>Bilgisayar mühendisliği öğrencisiyim. Fikirleri çalışan yazılıma çevirmeyi ve yaparak öğrenmeyi seviyorum.</p>
+      <div class="btns">
+        <a class="btn main" href="#projeler">Projelerime bak</a>
+        <a class="btn alt" href="#iletisim">Bana ulaş</a>
+      </div>
+    </div>
+
+    <section id="hakkimda" class="grid about">
+      <h2>Hakkımda</h2>
+      <div>
+        <p>Bilecik Şeyh Edebali Üniversitesi’nde Bilgisayar Mühendisliği okuyorum. Yazılım geliştirmeyi, veriyle çalışmayı ve yeni teknolojileri denemeyi seviyorum.</p>
+        <p>Şu an staj ve proje fırsatları arıyorum. Birlikte bir şey yapmak istersen yazabilirsin.</p>
+      </div>
+    </section>
+
+    <section id="projeler" class="grid">
+      <h2>Projeler</h2>
+      <ul class="projects">
+          <li>
+          <h3>TÜBİTAK 1002 Araştırma Projesi</h3>
+          <p>Jimnastik müsabakalarında hakemlerin puanlama yapmasına destek olan bir sistem.</p>
+          <span class="tech">Python,Mediapipe, SQL</span>
+        </li>
+        <li>
+          <h3>TEKNOFEST İKA </h3>
+          <p>Bilgisayar Mühendisi, Donanım Ekibi. Aracın sensörleri ile ana bilgisayar arasındaki iletişim süreçleri üzerinde çalışılması.</p>
+          <span class="tech">Java,Gömülü Sistemler</span>
+        </li>
+        <li>
+          <h3>Kişisel web sitem</h3>
+          <p>GitHub Pages üzerinde yayınlanan, kendi alan adımla çalışan portföy sitesi.</p>
+          <span class="tech">HTML, CSS, GitHub Pages</span>
+        </li>
+        <li>
+          <h3>Takı Sandığım</h3>
+          <p>Düğünlerde alınan hediyelerin kaydedilmesini ve dosyalar halinde düzenlenmesini sağlayan bir Flutter mobil uygulaması.</p>
+          <span class="tech">Dart(Flutter)</span>
+        </li>
+        <li>
+          <h3>Sepet Ortağım</h3>
+          <p>Hackathon Takım Projesi; Öğrencilerin yemek siparişlerini birleştirerek teslimat maliyetlerini düşürmelerini sağlayan bir ortak sipariş sistemi.</p>
+          <span class="tech">PostreSQL, MVC ,Asp.Net</span>
+        </li>
+        <li>
+          <h3>Veri Etiketleme Platformu</h3>
+          <p>Veri etiketleme işlemlerine yönelik, çok modüllü ve herkese açık bir platform.</p>
+          <span class="tech">Java, SQL</span>
+        </li>
+        
+      </ul>
+    </section>
+
+    <section id="beceriler" class="grid">
+      <h2>Beceriler</h2>
+      <ul class="skills">
+        <li>Python</li><li>Java</li><li>C</li><li>HTML ve CSS</li><li>Git ve GitHub</li><li>SQL</li><li>JavaScript</li><li>Flutter</li>
+      </ul>
+    </section>
+
+    <section id="iletisim" class="grid contact">
+      <h2>İletişim</h2>
+      <div>
+        <a class="big" href="mailto:halimeozoymak202020@gmail.com">halimeozoymak202020@gmail.com</a>
+        <ul>
+          <li><a href="https://github.com/Halimeozoymak">GitHub</a></li>
+          
+          <li><a href="https://www.linkedin.com/in/halime-özoymak">LinkedIn</a></li> -->
+        </ul>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Halime ÖZOYMAK</div>
+</footer>
 </body>
 </html>
